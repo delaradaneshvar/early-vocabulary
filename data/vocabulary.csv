@@ -1,0 +1,1462 @@
+"data_id","age","production","sex","mom_ed","birth_order","source_name","license","longitudinal"
+129242,27,497,"Female","Some Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129243,21,369,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129244,26,190,"Female","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129245,27,264,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129246,19,159,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129247,30,513,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129248,25,444,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129249,24,582,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129250,28,558,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129251,18,7,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129252,29,526,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129253,26,190,"Female","Some Secondary","Fifth","Marchman (Norming)","CC-BY",FALSE
+129254,18,32,"Male","Some Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129255,24,126,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129256,28,199,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129257,24,330,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129258,26,181,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129259,16,16,"Male","Primary","Third","Marchman (Norming)","CC-BY",FALSE
+129260,17,166,"Male","Some College","Sixth","Marchman (Norming)","CC-BY",FALSE
+129261,30,643,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129262,19,143,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129263,28,644,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129264,26,379,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129265,29,462,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129266,22,208,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129267,23,251,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129268,29,569,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129269,24,514,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129270,25,672,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129271,17,60,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129272,24,292,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129273,25,234,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129274,24,181,"Male","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129275,25,65,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129276,16,57,"Female","Secondary","Fifth","Marchman (Norming)","CC-BY",FALSE
+129277,19,22,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129278,18,4,"Male","College","Eighth","Marchman (Norming)","CC-BY",FALSE
+129279,17,8,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129280,18,47,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129281,19,27,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129282,23,397,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129283,16,25,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129284,23,117,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129285,20,97,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129286,28,215,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129287,22,323,"Male","Some Secondary","Sixth","Marchman (Norming)","CC-BY",FALSE
+129288,30,316,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129289,25,141,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129290,23,237,"Male","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129291,21,206,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129292,23,91,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129293,24,266,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129294,23,66,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129295,19,72,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129296,27,183,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129297,28,212,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129298,28,226,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129299,27,289,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129300,17,39,"Female","Some Secondary","Fifth","Marchman (Norming)","CC-BY",FALSE
+129301,27,65,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129302,28,301,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129303,18,45,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129304,30,530,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129305,29,603,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129306,29,201,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129307,23,25,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129308,18,11,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129309,24,219,"Female","Some College","Seventh","Marchman (Norming)","CC-BY",FALSE
+129310,29,338,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129311,25,220,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129312,30,643,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129313,25,229,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129314,21,264,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129315,24,165,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129316,28,320,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129317,26,532,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129318,29,44,"Female","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129319,21,13,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129320,23,535,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129321,27,132,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129322,25,671,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129323,20,20,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129324,28,193,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129325,22,362,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129326,29,462,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129327,28,414,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129328,21,149,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129329,27,224,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129330,25,296,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129331,17,319,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129332,25,407,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129333,30,514,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129334,26,270,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129335,25,395,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129336,24,517,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129337,18,293,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129338,18,1,"Male","Some Secondary","Fifth","Marchman (Norming)","CC-BY",FALSE
+129339,21,183,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129340,22,31,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129341,27,150,"Female","Primary","Second","Marchman (Norming)","CC-BY",FALSE
+129342,21,139,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129343,20,118,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129344,24,371,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129345,29,611,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129346,25,144,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129347,19,225,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129348,27,144,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129349,24,177,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129350,27,228,"Male","Secondary","Fifth","Marchman (Norming)","CC-BY",FALSE
+129351,29,286,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129352,20,141,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129353,27,124,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129354,22,272,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129355,17,67,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129356,27,555,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129357,19,32,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129358,28,189,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129359,25,321,"Female","Some College","Fifth","Marchman (Norming)","CC-BY",FALSE
+129360,23,233,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129361,22,21,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129362,29,186,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129363,20,173,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129364,22,121,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129365,20,62,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129366,27,457,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129367,21,18,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129368,28,361,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129369,21,3,"Female","Primary","Third","Marchman (Norming)","CC-BY",FALSE
+129370,23,175,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129371,20,59,"Male","Some Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129372,29,182,"Female","Some College","Fifth","Marchman (Norming)","CC-BY",FALSE
+129373,26,458,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129374,17,11,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129375,25,87,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129376,17,55,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129377,16,72,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+129378,16,16,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129379,29,63,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129380,20,148,"Female","Graduate","Sixth","Marchman (Norming)","CC-BY",FALSE
+129381,21,131,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129382,22,52,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129383,28,370,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129384,17,226,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129385,26,456,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129386,17,22,"Male","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129387,16,36,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129388,19,92,"Male","Primary","Third","Marchman (Norming)","CC-BY",FALSE
+129389,21,32,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129390,16,9,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129391,26,54,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129392,22,327,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129393,29,369,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129394,24,34,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129395,23,66,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129396,28,386,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129397,20,190,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129398,19,23,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129399,29,297,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129400,21,73,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129401,25,138,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129402,29,496,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129403,24,92,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129404,18,59,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129405,20,156,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129406,27,570,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129407,28,350,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129408,22,28,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129409,29,315,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129410,25,41,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129411,26,502,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129412,25,415,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129413,21,68,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129414,23,109,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129415,17,17,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129416,23,145,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129417,21,86,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129418,21,151,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129419,21,160,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129420,27,584,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129421,26,466,"Female","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129422,24,148,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129423,20,219,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129424,28,540,"Male","Some Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129425,23,160,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129426,20,23,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129427,26,247,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129428,30,117,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129429,28,387,"Female","Some Secondary","Sixth","Marchman (Norming)","CC-BY",FALSE
+129430,29,375,"Male","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129431,25,564,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129432,27,300,"Male","Some College","Sixth","Marchman (Norming)","CC-BY",FALSE
+129433,19,111,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129434,25,178,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129435,22,44,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129436,20,296,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129437,26,183,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129438,30,451,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129439,22,385,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129440,23,169,"Female","Some Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129441,25,551,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129442,22,49,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129443,27,262,"Male","Secondary","Fifth","Marchman (Norming)","CC-BY",FALSE
+129444,18,23,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129445,20,4,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129446,18,99,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129447,20,104,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129448,23,259,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129449,26,131,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129450,27,503,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129451,27,522,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129452,26,547,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129453,21,476,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129454,28,451,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129455,26,47,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129456,26,570,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129457,29,75,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129458,25,541,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129459,30,603,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129460,25,139,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129461,27,215,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129462,27,677,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129463,25,23,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129464,28,414,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129465,27,134,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129466,25,163,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129467,25,479,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129468,27,366,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129469,28,433,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129470,27,29,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129471,27,424,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129472,27,295,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129473,30,324,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129474,19,60,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129475,25,45,"Male","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129476,25,38,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129477,27,307,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129478,24,172,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129479,21,554,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129480,19,580,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129481,28,106,"Male","Primary","First","Marchman (Norming)","CC-BY",FALSE
+129482,22,327,"Female","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129483,16,83,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129484,27,374,"Female","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129485,21,152,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129486,30,357,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129487,18,42,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129488,17,21,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129489,27,235,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129490,18,127,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129491,22,425,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129492,22,179,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129493,19,29,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129494,28,516,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129495,17,111,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129496,18,76,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129497,29,173,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129498,22,76,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129499,16,83,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129500,26,657,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129501,20,137,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129502,28,276,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129503,28,362,"Female","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129504,20,475,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129505,17,290,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129506,28,607,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129507,27,314,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129508,20,226,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129509,30,337,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129510,30,566,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129511,27,607,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129512,26,354,"Female","Some Secondary","Fifth","Marchman (Norming)","CC-BY",FALSE
+129513,23,326,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129514,26,338,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129515,21,169,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129516,16,7,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129517,17,25,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129518,19,52,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129519,19,434,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129520,21,10,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129521,25,77,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129522,25,457,"Male","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129523,25,151,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129524,20,50,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129525,29,381,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129526,26,212,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129527,27,116,"Male","Primary","Second","Marchman (Norming)","CC-BY",FALSE
+129528,24,245,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129529,20,65,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129530,24,417,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129531,19,25,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129532,24,394,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129533,19,85,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129534,27,111,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129535,25,199,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129536,20,370,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129537,29,639,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129538,21,312,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129539,27,585,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129540,27,331,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129541,19,103,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129542,20,73,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129543,30,575,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129544,23,551,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129545,17,10,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129546,28,253,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129547,18,156,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129548,26,430,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129549,17,29,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129550,29,349,"Male","College",NA,"Marchman (Norming)","CC-BY",FALSE
+129551,18,124,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129552,18,28,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129553,22,302,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129554,29,560,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129555,27,305,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129556,30,314,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129557,20,345,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129558,21,317,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129559,25,138,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129560,28,468,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129561,26,40,"Male","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+129562,27,632,"Male","Some Graduate","Fourth","Marchman (Norming)","CC-BY",FALSE
+129563,24,87,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129564,20,100,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129565,29,656,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129566,20,188,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129567,26,273,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+129568,17,90,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129569,21,252,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129570,18,34,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129571,23,315,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129572,27,429,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129573,23,76,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129574,23,405,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129575,24,41,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129576,27,324,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129577,30,675,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129578,27,267,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129579,30,386,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129580,30,393,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129581,20,211,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129582,18,29,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129583,21,483,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129584,30,638,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129585,24,339,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129586,26,72,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129587,17,176,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129588,30,449,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129589,28,528,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129590,20,66,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129591,22,154,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129592,24,501,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129593,25,448,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129594,26,69,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129595,20,84,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129596,25,484,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129597,24,222,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129598,16,291,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129599,16,58,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129600,26,64,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129601,20,47,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129602,24,150,"Female","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129603,20,99,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129604,23,379,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129605,17,131,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129606,20,205,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129607,26,610,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129608,17,14,"Female","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129609,17,7,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129610,22,410,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129611,27,612,"Male","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+129612,25,66,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129613,20,159,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129614,22,100,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129615,22,8,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129616,24,218,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129617,20,5,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129618,21,59,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129619,26,141,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129620,18,119,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129621,23,159,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129622,25,473,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129623,21,327,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129624,30,629,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129625,25,451,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129626,22,67,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129627,30,644,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129628,22,568,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129629,26,243,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129630,26,239,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129631,29,640,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129632,27,366,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129633,20,65,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129634,24,128,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129635,26,351,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129636,25,301,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129637,22,377,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129638,29,106,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129639,29,490,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129640,30,581,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129641,17,219,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129642,24,94,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129643,19,219,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129644,21,409,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129645,18,118,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129646,24,238,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129647,25,528,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129648,16,17,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129649,29,459,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129650,24,574,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129651,29,536,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129652,16,103,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129653,18,42,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129654,26,577,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129655,19,237,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129656,29,444,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129657,26,298,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129658,18,11,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129659,20,422,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129660,18,147,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129661,20,311,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129662,27,667,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129663,22,164,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129664,19,29,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129665,20,481,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129666,24,210,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129667,20,67,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129668,30,553,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+129669,18,128,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129670,30,480,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129671,29,680,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129672,25,526,"Female","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129673,24,203,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129674,19,309,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129675,19,313,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129676,29,367,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129677,30,508,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129678,18,90,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129679,25,126,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129680,21,289,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129681,21,246,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129682,19,344,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129683,30,615,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129684,17,488,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129685,24,601,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129686,28,298,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129687,23,27,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129688,18,31,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129689,18,202,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129690,16,42,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129691,19,229,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129692,30,595,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129693,29,615,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129694,20,3,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129695,21,93,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+129696,18,33,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129697,26,409,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129698,24,242,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129699,27,381,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129700,18,26,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129701,30,627,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129702,28,256,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129703,28,442,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129704,19,50,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129705,29,575,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129706,30,584,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129707,16,27,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129708,22,20,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129709,19,471,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129710,19,22,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129711,17,100,"Male","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129712,19,26,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+129713,26,562,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129714,16,49,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129715,26,490,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129716,29,584,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129717,29,173,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129718,28,585,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129719,27,519,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129720,16,182,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129721,29,364,"Male","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+129722,21,20,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129723,26,229,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129724,23,210,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129725,30,442,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129726,24,394,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129727,21,102,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129728,18,183,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129729,22,185,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129730,17,124,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129731,27,508,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129732,21,80,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129733,18,13,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129734,26,404,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129735,26,595,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129736,28,198,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129737,23,522,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129738,28,564,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129739,19,68,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129740,24,391,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129741,22,452,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129742,26,531,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129743,22,443,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129744,19,25,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129745,28,513,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129746,25,435,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129747,21,398,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129748,20,19,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129749,22,569,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129750,23,315,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129751,23,340,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+129752,22,44,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129753,23,427,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129754,22,473,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129755,20,218,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129756,28,674,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129757,24,350,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129758,21,185,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129759,18,8,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129760,17,46,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129761,25,183,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+129762,17,34,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129763,24,322,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129764,24,397,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129765,24,235,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129766,20,357,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129767,21,140,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129768,17,107,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129769,27,648,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129770,24,550,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129771,19,61,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129772,24,278,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129773,22,175,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129774,30,373,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129775,24,306,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129776,30,519,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129777,19,63,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129778,24,275,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129779,23,327,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129780,26,541,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129781,21,192,"Female","Some College",NA,"Marchman (Norming)","CC-BY",FALSE
+129782,24,371,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129783,30,424,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129784,26,584,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129785,30,588,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129786,25,495,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129787,26,490,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129788,25,89,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129789,24,494,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129790,20,222,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129791,20,63,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129792,27,549,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129793,21,232,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129794,22,127,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129795,24,478,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129796,29,653,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129797,30,622,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129798,29,633,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129799,30,663,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129800,27,170,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129801,27,94,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129802,16,80,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129803,27,650,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129804,18,16,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129805,25,398,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129806,18,508,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129807,19,88,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129808,23,198,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129809,16,6,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129810,19,66,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129811,24,46,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129812,23,450,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129813,30,661,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129814,24,400,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129815,21,104,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129816,19,142,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129817,25,344,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129818,21,159,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129819,17,149,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129820,18,163,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129821,19,76,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129822,29,672,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129823,18,52,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129824,22,95,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129825,16,121,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129826,24,352,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129827,17,21,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129828,19,84,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129829,21,423,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129830,22,296,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129831,27,479,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129832,28,20,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129833,23,480,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129834,19,154,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129835,30,456,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129836,24,528,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129837,24,26,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129838,24,304,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129839,27,168,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129840,26,270,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129841,26,304,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129842,29,434,"Male","Graduate","Fourth","Marchman (Norming)","CC-BY",FALSE
+129843,17,93,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129844,21,537,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129845,28,590,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129846,26,566,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129847,21,112,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129848,26,514,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129849,30,503,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129850,26,370,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129851,22,514,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129852,29,442,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129853,27,576,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129854,25,416,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129855,30,408,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129856,17,48,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129857,30,573,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129858,29,438,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129859,17,68,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129860,28,579,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129861,17,75,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129862,24,327,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129863,23,456,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129864,25,99,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129865,17,245,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129866,28,611,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129867,16,101,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129868,16,13,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129869,17,103,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129870,28,2,"Male","Some College",NA,"Marchman (Norming)","CC-BY",FALSE
+129871,27,460,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129872,28,463,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129873,29,363,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129874,21,189,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129875,29,630,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129876,25,217,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+129877,28,500,"Female","College",NA,"Marchman (Norming)","CC-BY",FALSE
+129878,27,568,"Female","Some College",NA,"Marchman (Norming)","CC-BY",FALSE
+129879,29,517,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129880,30,366,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129881,30,331,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129882,30,394,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129883,30,216,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129884,30,208,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129885,30,570,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+129886,30,569,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129887,30,652,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129888,30,512,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129889,30,626,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129890,30,602,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129891,26,213,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129892,25,324,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129893,25,283,"Female","Graduate","Fourth","Marchman (Norming)","CC-BY",FALSE
+129894,25,366,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129895,28,324,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129896,25,506,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129897,26,586,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129898,26,579,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129899,26,83,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129900,25,471,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129901,26,471,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129902,25,411,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129903,25,476,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129904,25,639,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129905,18,101,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129906,18,82,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129907,18,467,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129908,18,36,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129909,18,18,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129910,18,158,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129911,18,42,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129912,18,72,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129913,18,204,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129914,18,114,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129915,22,205,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129916,19,323,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129917,19,392,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129918,20,377,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129919,19,3,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129920,19,91,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129921,20,111,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129922,19,77,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129923,21,20,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129924,21,143,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129925,20,89,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+129926,21,546,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129927,20,529,"Female","College","Fifth","Marchman (Norming)","CC-BY",FALSE
+129928,20,66,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+129929,19,278,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129930,20,245,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129931,20,98,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129932,19,328,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129933,29,158,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129934,28,490,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129935,28,588,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129936,28,498,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129937,27,278,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129938,27,608,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129939,27,185,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129940,29,659,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129941,27,551,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129942,27,465,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129943,29,525,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+129944,28,387,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129945,27,528,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129946,27,364,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129947,26,662,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129948,27,597,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129949,27,190,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129950,27,372,"Female","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+129951,27,218,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129952,27,225,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129953,27,144,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129954,26,393,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129955,27,391,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129956,26,172,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129957,26,502,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129958,26,359,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129959,26,402,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129960,26,210,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129961,25,141,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129962,24,491,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129963,25,152,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129964,24,430,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129965,26,414,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129966,25,373,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129967,24,311,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129968,21,71,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129969,21,525,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129970,21,147,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129971,20,37,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129972,21,79,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129973,20,378,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129974,24,539,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129975,24,119,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129976,24,285,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129977,24,63,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129978,23,267,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+129979,24,68,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129980,23,398,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129981,24,114,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+129982,23,119,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129983,24,505,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129984,25,139,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129985,24,308,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129986,24,129,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129987,23,615,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129988,25,565,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+129989,26,178,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129990,19,450,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+129991,19,314,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129992,20,289,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+129993,19,551,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+129994,25,392,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+129995,24,287,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+129996,24,515,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+129997,23,253,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+129998,23,144,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+129999,23,314,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130000,23,346,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130001,23,418,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130002,24,219,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130003,22,490,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130004,23,284,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130005,22,21,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130006,22,366,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130007,21,248,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130008,21,58,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130009,21,158,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130010,21,394,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130011,21,285,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130012,21,211,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130013,23,224,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130014,22,199,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130015,22,191,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130016,23,28,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130017,22,199,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130018,22,278,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130019,22,102,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130020,24,121,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130021,24,12,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130022,23,367,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130023,23,272,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130024,22,523,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130025,16,27,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130026,16,24,"Female","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130027,16,13,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130028,17,42,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130029,28,429,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130030,29,609,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130031,28,359,"Male","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+130032,20,108,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130033,19,120,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130034,18,40,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130035,17,34,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130036,17,56,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130037,19,252,"Male",NA,"Fourth","Marchman (Norming)","CC-BY",FALSE
+130038,17,252,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130039,17,31,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130040,17,104,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130041,17,89,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130042,16,115,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130043,18,72,"Male","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130044,18,123,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130045,18,181,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+130046,17,57,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130047,18,439,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130048,17,24,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130049,17,30,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130050,16,87,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130051,16,23,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130052,28,476,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130053,28,311,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130054,28,388,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130055,18,57,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130056,27,659,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+130057,28,551,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130058,27,478,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130059,27,459,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130060,26,530,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130061,26,583,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130062,26,257,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130063,27,532,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130064,26,435,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130065,27,633,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130066,16,357,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130067,28,663,"Male","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130068,16,28,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130069,26,538,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130070,26,601,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130071,26,542,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130072,18,199,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130073,17,17,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130074,19,283,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130075,27,587,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130076,26,539,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130077,26,121,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130078,27,541,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130079,27,583,"Female","Graduate","Sixth","Marchman (Norming)","CC-BY",FALSE
+130080,26,143,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130081,26,181,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130082,25,452,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130083,25,405,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130084,25,178,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+130085,25,572,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130086,25,574,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130087,25,652,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130088,24,474,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130089,25,483,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130090,25,363,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130091,24,533,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130092,24,184,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130093,18,374,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130094,18,191,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130095,18,79,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130096,25,394,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130097,26,484,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130098,24,475,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130099,25,642,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130100,18,19,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130101,18,131,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130102,18,206,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130103,24,246,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130104,24,503,"Male","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130105,17,120,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+130106,17,89,"Male","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130107,18,180,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130108,17,40,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130109,18,14,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130110,23,545,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130111,27,548,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130112,25,269,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130113,25,521,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130114,24,471,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130115,24,66,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130116,23,456,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130117,23,310,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130118,23,196,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130119,23,440,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130120,24,668,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130121,23,259,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130122,22,391,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130123,24,454,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130124,23,531,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+130125,22,42,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130126,22,493,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130127,22,583,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130128,22,68,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130129,22,210,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130130,22,255,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130131,23,317,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130132,22,238,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130133,23,442,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130134,22,316,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130135,22,286,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130136,22,402,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130137,22,80,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130138,28,383,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130139,20,99,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130140,19,139,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130141,19,170,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130142,19,136,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130143,19,42,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130144,19,476,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130145,19,64,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130146,17,34,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130147,20,118,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130148,16,65,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130149,28,559,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130150,29,641,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130151,29,550,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130152,28,618,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130153,27,264,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130154,25,445,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130155,24,427,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130156,29,526,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130157,20,42,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130158,20,193,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130159,22,396,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130160,20,232,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130161,22,320,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130162,20,285,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130163,20,544,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130164,20,116,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130165,20,36,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130166,29,473,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130167,20,314,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130168,20,222,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130169,20,292,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130170,20,69,"Male","Some Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130171,20,81,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130172,20,310,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130173,20,176,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130174,30,593,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130175,22,111,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130176,21,415,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130177,20,167,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130178,21,164,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130179,20,217,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130180,23,536,"Female","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130181,29,255,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130182,20,485,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130183,30,582,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130184,30,560,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130185,30,657,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130186,30,654,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130187,30,617,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130188,21,471,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130189,29,460,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130190,30,541,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130191,18,127,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130192,17,281,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130193,30,629,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130194,30,482,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130195,18,186,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130196,28,463,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130197,16,71,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130198,17,50,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130199,16,15,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130200,16,17,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130201,16,107,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130202,25,188,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130203,25,319,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130204,30,597,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130205,29,284,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130206,20,219,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130207,20,78,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130208,24,35,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130209,20,273,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130210,21,36,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130211,20,154,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130212,20,117,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130213,26,560,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130214,28,510,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130215,26,406,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130216,27,539,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130217,23,184,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130218,18,220,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130219,20,68,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130220,27,227,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130221,25,201,"Female","College","Fifth","Marchman (Norming)","CC-BY",FALSE
+130222,20,265,"Female","Some Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130223,19,184,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130224,24,244,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130225,17,93,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130226,16,41,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130227,22,327,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130228,30,576,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130229,16,71,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130230,28,614,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130231,18,340,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130232,28,409,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130233,16,112,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130234,29,583,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130235,21,471,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130236,28,325,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130237,29,417,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130238,21,95,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130239,21,213,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130240,19,49,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130241,23,118,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130242,24,328,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130243,17,32,"Male","Some Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130244,24,399,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130245,18,361,"Female","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130246,16,89,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130247,16,7,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130248,19,127,"Female","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130249,29,274,"Female","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130250,30,220,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130251,19,156,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130252,19,230,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130253,22,38,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130254,28,180,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130255,19,255,"Male","Some Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130256,19,48,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+130257,29,603,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130258,30,647,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130259,30,652,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130260,16,11,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130261,17,74,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130262,17,88,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130263,16,8,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130264,16,10,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130265,16,90,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130266,17,57,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130267,17,85,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130268,18,23,"Male","Some Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130269,18,118,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130270,17,28,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130271,17,193,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130272,16,21,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130273,19,140,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130274,19,322,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130275,19,260,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130276,19,34,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130277,19,191,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130278,19,96,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130279,19,382,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130280,19,503,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130281,19,108,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+130282,19,156,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130283,16,31,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130284,16,62,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130285,17,58,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+130286,17,129,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130287,17,37,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130288,17,16,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130289,18,10,"Female","Some Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130290,18,222,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130291,19,123,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130292,20,121,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130293,19,51,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130294,20,302,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130295,24,108,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+130296,23,93,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130297,16,63,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130298,26,296,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130299,16,36,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130300,18,23,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130301,20,232,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130302,20,249,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130303,28,609,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130304,20,11,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130305,20,430,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130306,21,599,"Female","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130307,27,226,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130308,22,189,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130309,23,373,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130310,23,417,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130311,23,289,"Female","Some Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130312,28,375,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130313,28,139,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130314,28,111,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130315,28,565,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130316,29,341,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130317,29,617,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130318,16,38,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130319,16,16,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130320,16,129,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130321,16,129,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130322,17,118,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130323,17,45,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130324,17,33,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130325,17,21,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130326,17,44,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130327,18,117,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130328,18,98,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130329,18,106,"Male","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+130330,18,77,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130331,19,61,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130332,20,53,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130333,20,78,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130334,20,310,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130335,20,203,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130336,21,82,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130337,21,476,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130338,22,367,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130339,22,99,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130340,23,448,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130341,21,330,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130342,22,352,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130343,23,539,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130344,23,245,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130345,23,87,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130346,25,178,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130347,24,57,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130348,24,635,"Female","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130349,24,251,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130350,23,315,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130351,24,7,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130352,25,543,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130353,25,89,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+130354,26,582,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130355,25,581,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+130356,25,428,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130357,25,357,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130358,25,311,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130359,25,382,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130360,24,449,"Male","Some Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130361,26,644,"Male","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130362,26,396,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130363,27,488,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130364,27,629,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130365,28,650,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130366,28,502,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130367,29,390,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130368,29,465,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130369,30,654,"Male","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+130370,29,633,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130371,30,574,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130372,17,44,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130373,20,237,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130374,21,110,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+130375,21,340,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130376,21,400,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130377,21,226,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130378,24,131,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130379,22,163,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130380,22,432,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130381,22,290,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130382,23,47,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130383,23,182,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130384,24,160,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130385,24,397,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130386,23,179,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130387,24,360,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130388,25,495,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130389,23,264,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130390,24,488,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130391,25,463,"Female","Secondary","Fifth","Marchman (Norming)","CC-BY",FALSE
+130392,25,53,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130393,27,678,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130394,26,651,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130395,26,76,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130396,27,494,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130397,26,26,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130398,26,547,"Female","Some College","Fourth","Marchman (Norming)","CC-BY",FALSE
+130399,27,491,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130400,27,340,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130401,27,302,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130402,30,540,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130403,28,527,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130404,30,514,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130405,29,221,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130406,27,324,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130407,21,60,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130408,22,178,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130409,23,172,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130410,23,563,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130411,27,411,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130412,28,317,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130413,28,496,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130414,29,548,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130415,29,626,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130416,22,281,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130417,21,363,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130418,29,234,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130419,23,273,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130420,22,334,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130421,24,502,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130422,24,492,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130423,18,0,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130424,25,63,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130425,23,623,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130426,22,307,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130427,21,102,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130428,21,182,"Male","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130429,21,6,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130430,27,563,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130431,27,671,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130432,20,432,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130433,25,378,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130434,18,454,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130435,18,144,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130436,27,312,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130437,18,71,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130438,30,613,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130439,27,501,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130440,26,459,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130441,20,426,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130442,17,98,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130443,24,54,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130444,23,638,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130445,26,446,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130446,21,75,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130447,22,600,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130448,23,298,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130449,19,141,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130450,20,86,"Male","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130451,26,449,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130452,21,66,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130453,21,71,"Female","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130454,23,54,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130455,26,605,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130456,24,255,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130457,27,577,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130458,18,41,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130459,26,141,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130460,19,373,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130461,23,622,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130462,23,621,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130463,26,602,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130464,29,536,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130465,28,529,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130466,28,543,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130467,27,571,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130468,27,531,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130469,27,421,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130470,27,490,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130471,27,147,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130472,26,590,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130473,29,480,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130474,26,468,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130475,26,214,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130476,26,442,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130477,25,479,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130478,25,148,"Female","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130479,25,494,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130480,24,79,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130481,24,176,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130482,23,446,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130483,23,395,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130484,23,371,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130485,22,488,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130486,22,388,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130487,22,495,"Female","Some Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130488,22,81,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130489,22,125,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130490,22,291,"Female","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130491,20,142,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130492,20,47,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+130493,19,182,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130494,18,15,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130495,18,14,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130496,18,52,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130497,17,43,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130498,16,11,"Male","Some Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130499,25,366,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130500,27,507,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130501,29,462,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130502,29,442,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130503,29,150,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130504,28,426,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130505,22,36,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130506,21,93,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130507,16,50,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130508,22,73,"Female","Secondary","Fourth","Marchman (Norming)","CC-BY",FALSE
+130509,16,60,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130510,18,13,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130511,19,50,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130512,29,309,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130513,29,625,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130514,22,442,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130515,16,43,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130516,21,344,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+130517,24,262,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130518,25,377,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130519,24,137,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130520,28,626,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130521,16,45,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130522,17,38,"Male","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130523,17,72,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130524,23,193,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130525,24,522,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130526,16,10,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130527,16,42,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130528,16,82,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130529,16,97,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130530,16,118,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130531,24,42,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130532,24,57,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130533,24,402,"Male","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130534,24,610,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130535,27,461,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130536,24,540,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130537,24,619,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130538,18,65,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130539,17,104,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130540,16,21,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130541,18,25,"Male","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130542,18,44,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130543,18,45,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130544,20,18,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130545,29,33,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130546,19,46,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130547,20,96,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130548,21,361,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130549,21,140,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130550,21,465,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130551,22,146,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130552,22,42,"Female","Some College","Third","Marchman (Norming)","CC-BY",FALSE
+130553,22,488,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130554,25,303,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130555,25,444,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130556,26,410,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130557,27,407,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130558,27,416,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130559,27,578,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130560,28,520,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130561,24,43,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130562,24,300,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130563,26,631,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130564,28,150,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130565,28,468,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130566,27,416,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130567,25,569,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130568,25,546,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130569,25,274,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130570,24,278,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130571,24,383,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130572,23,471,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130573,21,55,"Female","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+130574,21,289,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130575,21,295,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130576,20,452,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130577,20,34,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130578,19,110,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130579,18,50,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130580,16,31,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130581,16,27,"Female","Some Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130582,28,475,"Male","Secondary","Third","Marchman (Norming)","CC-BY",FALSE
+130583,18,26,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130584,25,605,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130585,21,131,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130586,23,556,"Female","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130587,28,424,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130588,27,648,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130589,27,629,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130590,23,308,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130591,19,306,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+130592,18,118,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130593,24,389,"Female","College","Fourth","Marchman (Norming)","CC-BY",FALSE
+130594,23,377,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130595,23,517,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130596,25,390,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130597,17,34,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130598,29,483,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130599,23,504,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130600,27,590,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130601,24,415,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130602,23,344,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130603,21,130,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130604,17,98,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130605,27,17,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130606,23,386,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130607,23,338,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130608,23,243,"Female","College","Third","Marchman (Norming)","CC-BY",FALSE
+130609,20,145,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130610,28,237,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130611,26,420,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130612,25,186,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130613,24,371,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130614,24,498,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130615,23,132,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130616,23,254,"Female","Secondary","Second","Marchman (Norming)","CC-BY",FALSE
+130617,24,543,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130618,24,262,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130619,27,580,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130620,18,32,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130621,24,197,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130622,23,262,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130623,26,553,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130624,24,479,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130625,24,317,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130626,17,49,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130627,17,167,"Female","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130628,16,51,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130629,30,636,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130630,16,15,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130631,16,9,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130632,16,67,"Male","College","Third","Marchman (Norming)","CC-BY",FALSE
+130633,20,284,"Female","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130634,20,264,"Female","Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130635,20,49,"Male","Some Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130636,20,72,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130637,20,261,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130638,20,393,"Female","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130639,18,36,"Female","College","Second","Marchman (Norming)","CC-BY",FALSE
+130640,19,20,"Male","Some College","Second","Marchman (Norming)","CC-BY",FALSE
+130641,20,32,"Male","Graduate","Second","Marchman (Norming)","CC-BY",FALSE
+130642,20,221,"Female","College","First","Marchman (Norming)","CC-BY",FALSE
+130643,19,169,"Female","Graduate","Third","Marchman (Norming)","CC-BY",FALSE
+130644,19,60,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130645,19,8,"Male","College","Second","Marchman (Norming)","CC-BY",FALSE
+130646,20,188,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130647,20,170,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130648,20,98,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130649,30,613,"Male","Some College","First","Marchman (Norming)","CC-BY",FALSE
+130650,30,514,"Male","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130651,30,451,"Female","Some Secondary","First","Marchman (Norming)","CC-BY",FALSE
+130652,30,432,"Female","Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130653,30,562,"Male","College","First","Marchman (Norming)","CC-BY",FALSE
+130654,30,388,"Male","Some Graduate","First","Marchman (Norming)","CC-BY",FALSE
+130711,16,11,"Male","Some College","Third","Marchman (Wisconsin)","CC-BY",FALSE
+130762,16,66,"Female","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+130792,17,17,"Female","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+130834,18,19,"Male","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+130842,18,79,"Male","Some Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+130846,18,346,"Female","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+130850,18,82,"Female","Secondary","Second","Marchman (Wisconsin)","CC-BY",FALSE
+130857,18,100,"Female","Some Secondary","Third","Marchman (Wisconsin)","CC-BY",FALSE
+130891,18,212,"Female","Some Secondary","Fourth","Marchman (Wisconsin)","CC-BY",FALSE
+130901,18,18,"Female","College","First","Marchman (Wisconsin)","CC-BY",FALSE
+130919,18,23,"Male","College","First","Marchman (Wisconsin)","CC-BY",FALSE
+130949,19,59,"Female","Some College","Second","Marchman (Wisconsin)","CC-BY",FALSE
+130960,19,50,"Male","Some Secondary","Second","Marchman (Wisconsin)","CC-BY",FALSE
+130964,19,109,"Male","Secondary","Third","Marchman (Wisconsin)","CC-BY",FALSE
+130966,19,204,"Female","Secondary","Second","Marchman (Wisconsin)","CC-BY",FALSE
+130970,19,24,"Male","Secondary","Second","Marchman (Wisconsin)","CC-BY",FALSE
+130981,20,439,"Female","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+130987,20,20,"Female","Some Secondary","Second","Marchman (Wisconsin)","CC-BY",FALSE
+130990,20,122,"Female","Graduate","Second","Marchman (Wisconsin)","CC-BY",FALSE
+130995,20,50,"Female","Secondary","Second","Marchman (Wisconsin)","CC-BY",FALSE
+131003,21,39,"Female","Some Secondary","Fourth","Marchman (Wisconsin)","CC-BY",FALSE
+131005,21,3,"Male","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131007,21,8,"Male","Some Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131012,22,505,"Female","Some Secondary","Third","Marchman (Wisconsin)","CC-BY",FALSE
+131026,23,156,"Male","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131028,23,570,"Male","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131033,23,247,"Male","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131040,23,213,"Female","Secondary","Second","Marchman (Wisconsin)","CC-BY",FALSE
+131044,24,337,"Female","Graduate","First","Marchman (Wisconsin)","CC-BY",FALSE
+131051,24,480,"Female","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131073,24,178,"Male","Some College","Second","Marchman (Wisconsin)","CC-BY",FALSE
+131081,24,451,"Male","Some Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131091,24,215,"Female","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131113,24,96,"Male","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131136,25,45,"Male","College","First","Marchman (Wisconsin)","CC-BY",FALSE
+131163,26,230,"Male","Secondary","First","Marchman (Wisconsin)","CC-BY",FALSE
+131318,19,384,"Female","College","Second","Marchman (Dallas)","CC-BY",FALSE
+131331,24,76,"Male","Some Secondary","First","Marchman (Dallas)","CC-BY",FALSE
+131334,19,313,"Female","Some College","First","Marchman (Dallas)","CC-BY",FALSE
+131365,30,555,"Female","College","First","Marchman (Dallas)","CC-BY",FALSE
+131482,24,403,"Male","Some College","Second","Marchman (Dallas)","CC-BY",FALSE
+131587,19,175,"Female","College","First","Marchman (Dallas)","CC-BY",FALSE
+131607,23,592,"Male","Secondary","Second","Marchman (Dallas)","CC-BY",FALSE
+131645,24,549,"Female","Some College","First","Marchman (Dallas)","CC-BY",FALSE
+131707,18,151,"Female","Some College","First","Marchman (Dallas)","CC-BY",FALSE
+131881,19,272,"Female","Some College","Fourth","Marchman (Dallas)","CC-BY",FALSE
+131912,24,495,"Female","College","First","Marchman (Dallas)","CC-BY",FALSE
+131948,21,117,"Female","Secondary","Second","Marchman (Dallas)","CC-BY",FALSE
